@@ -1,0 +1,1513 @@
+{
+ "ui": {
+  "viewer": "Original textbook",
+  "edition": "Edition",
+  "previous": "Previous",
+  "next": "Next",
+  "show": "Show original",
+  "hide": "Hide original",
+  "showBrowse": "Show browse",
+  "hideBrowse": "Hide browse",
+  "loading": "Loading textbook…",
+  "failed": "Could not display this textbook page.",
+  "unmapped": "This edition has no matching section."
+ },
+ "editions": [
+  {
+   "label": "1st edition, 1990 (DjVu)",
+   "type": "djvu",
+   "file": "CLRS_1st_1990.djvu"
+  },
+  {
+   "label": "2nd edition, 2001",
+   "type": "pdf",
+   "file": "CLRS_2nd_2001.pdf"
+  },
+  {
+   "label": "3rd edition, 2009",
+   "type": "pdf",
+   "file": "CLRS_3rd_2009.pdf"
+  },
+  {
+   "label": "4th edition, 2022",
+   "type": "pdf",
+   "file": "CLRS_4th_2022.pdf"
+  }
+ ],
+ "sections": {
+  "01": {
+   "": [
+    16,
+    10,
+    26,
+    27
+   ],
+   "1-1-algorithms": [
+    16,
+    10,
+    26,
+    27
+   ],
+   "1-2-algorithms-as-a-technology": [
+    null,
+    14,
+    32,
+    34
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "02": {
+   "": [
+    16,
+    18,
+    37,
+    39
+   ],
+   "2-1-insertion-sort": [
+    16,
+    18,
+    37,
+    39
+   ],
+   "2-2-analyzing-algorithms": [
+    17,
+    23,
+    44,
+    47
+   ],
+   "2-3-designing-algorithms": [
+    22,
+    29,
+    50,
+    56
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "03": {
+   "": [
+    34,
+    40,
+    64,
+    71
+   ],
+   "3-1-o-notation-notation-and-notation": [
+    34,
+    40,
+    64,
+    72
+   ],
+   "3-2-asymptotic-notation-formal-definitions": [
+    34,
+    40,
+    64,
+    75
+   ],
+   "3-3-standard-notations-and-common-functions": [
+    43,
+    48,
+    74,
+    85
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "04": {
+   "": [
+    748,
+    642,
+    96,
+    98
+   ],
+   "4-1-multiplying-square-matrices": [
+    748,
+    642,
+    96,
+    102
+   ],
+   "4-2-strassen-s-algorithm-for-matrix-multiplication": [
+    748,
+    642,
+    96,
+    107
+   ],
+   "4-3-the-substitution-method-for-solving-recurrences": [
+    65,
+    59,
+    104,
+    112
+   ],
+   "4-4-the-recursion-tree-method-for-solving-recurrences": [
+    69,
+    63,
+    109,
+    117
+   ],
+   "4-5-the-master-method-for-solving-recurrences": [
+    72,
+    67,
+    114,
+    123
+   ],
+   "4-6-proof-of-the-continuous-master-theorem": [
+    75,
+    70,
+    118,
+    129
+   ],
+   "4-7-akra-bazzi-recurrences": [
+    null,
+    null,
+    null,
+    137
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "05": {
+   "": [
+    null,
+    83,
+    135,
+    148
+   ],
+   "5-1-the-hiring-problem": [
+    null,
+    83,
+    135,
+    148
+   ],
+   "5-2-indicator-random-variables": [
+    138,
+    86,
+    139,
+    152
+   ],
+   "5-3-randomized-algorithms": [
+    172,
+    90,
+    143,
+    156
+   ],
+   "5-4-probabilistic-analysis-and-further-uses-of-indicator-random-variables": [
+    138,
+    96,
+    151,
+    162
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "06": {
+   "": [
+    151,
+    113,
+    172,
+    183
+   ],
+   "6-1-heaps": [
+    151,
+    113,
+    172,
+    183
+   ],
+   "6-2-maintaining-the-heap-property": [
+    153,
+    115,
+    175,
+    186
+   ],
+   "6-3-building-a-heap": [
+    156,
+    117,
+    177,
+    189
+   ],
+   "6-4-the-heapsort-algorithm": [
+    158,
+    120,
+    180,
+    192
+   ],
+   "6-5-priority-queues": [
+    160,
+    121,
+    183,
+    194
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "07": {
+   "": [
+    164,
+    128,
+    191,
+    204
+   ],
+   "7-1-description-of-quicksort": [
+    164,
+    128,
+    191,
+    205
+   ],
+   "7-2-performance-of-quicksort": [
+    167,
+    131,
+    195,
+    209
+   ],
+   "7-3-a-randomized-version-of-quicksort": [
+    172,
+    135,
+    200,
+    213
+   ],
+   "7-4-analysis-of-quicksort": [
+    174,
+    136,
+    201,
+    215
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "08": {
+   "": [
+    184,
+    145,
+    212,
+    227
+   ],
+   "8-1-lower-bounds-for-sorting": [
+    184,
+    145,
+    212,
+    227
+   ],
+   "8-2-counting-sort": [
+    186,
+    147,
+    215,
+    230
+   ],
+   "8-3-radix-sort": [
+    189,
+    149,
+    218,
+    233
+   ],
+   "8-4-bucket-sort": [
+    191,
+    153,
+    221,
+    237
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "09": {
+   "": [
+    197,
+    161,
+    235,
+    249
+   ],
+   "9-1-minimum-and-maximum": [
+    197,
+    161,
+    235,
+    250
+   ],
+   "9-2-selection-in-expected-linear-time": [
+    198,
+    162,
+    236,
+    252
+   ],
+   "9-3-selection-in-worst-case-linear-time": [
+    200,
+    166,
+    241,
+    258
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "10": {
+   "": [
+    211,
+    175,
+    253,
+    274
+   ],
+   "10-1-simple-array-based-data-structures-arrays-matrices-stacks-queues": [
+    211,
+    175,
+    253,
+    274
+   ],
+   "10-2-linked-lists": [
+    214,
+    178,
+    257,
+    280
+   ],
+   "10-3-representing-rooted-trees": [
+    223,
+    186,
+    267,
+    287
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "11": {
+   "": [
+    229,
+    192,
+    275,
+    294
+   ],
+   "11-1-direct-address-tables": [
+    229,
+    192,
+    275,
+    295
+   ],
+   "11-2-hash-tables": [
+    231,
+    194,
+    277,
+    297
+   ],
+   "11-3-hash-functions": [
+    237,
+    199,
+    283,
+    304
+   ],
+   "11-4-open-addressing": [
+    242,
+    206,
+    290,
+    315
+   ],
+   "11-5-practical-considerations": [
+    null,
+    null,
+    null,
+    323
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "12": {
+   "": [
+    254,
+    220,
+    307,
+    334
+   ],
+   "12-1-what-is-a-binary-search-tree": [
+    254,
+    220,
+    307,
+    334
+   ],
+   "12-2-querying-a-binary-search-tree": [
+    256,
+    223,
+    310,
+    338
+   ],
+   "12-3-insertion-and-deletion": [
+    260,
+    227,
+    315,
+    343
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "13": {
+   "": [
+    274,
+    238,
+    329,
+    353
+   ],
+   "13-1-properties-of-red-black-trees": [
+    274,
+    238,
+    329,
+    353
+   ],
+   "13-2-rotations": [
+    275,
+    242,
+    333,
+    357
+   ],
+   "13-3-insertion": [
+    278,
+    244,
+    336,
+    360
+   ],
+   "13-4-deletion": [
+    282,
+    250,
+    344,
+    368
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "14": {
+   "": [
+    null,
+    null,
+    381,
+    384
+   ],
+   "14-1-rod-cutting": [
+    null,
+    null,
+    381,
+    385
+   ],
+   "14-2-matrix-chain-multiplication": [
+    311,
+    284,
+    391,
+    395
+   ],
+   "14-3-elements-of-dynamic-programming": [
+    318,
+    290,
+    399,
+    404
+   ],
+   "14-4-longest-common-subsequence": [
+    323,
+    300,
+    411,
+    415
+   ],
+   "14-5-optimal-binary-search-trees": [
+    null,
+    305,
+    418,
+    422
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "15": {
+   "": [
+    338,
+    317,
+    436,
+    439
+   ],
+   "15-1-an-activity-selection-problem": [
+    338,
+    317,
+    436,
+    440
+   ],
+   "15-2-elements-of-the-greedy-strategy": [
+    342,
+    325,
+    444,
+    448
+   ],
+   "15-3-huffman-codes": [
+    346,
+    329,
+    449,
+    453
+   ],
+   "15-4-offline-caching": [
+    null,
+    null,
+    null,
+    462
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "16": {
+   "": [
+    366,
+    348,
+    473,
+    470
+   ],
+   "16-1-aggregate-analysis": [
+    366,
+    348,
+    473,
+    471
+   ],
+   "16-2-the-accounting-method": [
+    369,
+    351,
+    477,
+    475
+   ],
+   "16-3-the-potential-method": [
+    372,
+    354,
+    480,
+    478
+   ],
+   "16-4-dynamic-tables": [
+    376,
+    358,
+    484,
+    482
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "17": {
+   "": [
+    291,
+    262,
+    360,
+    502
+   ],
+   "17-1-dynamic-order-statistics": [
+    291,
+    262,
+    360,
+    502
+   ],
+   "17-2-how-to-augment-a-data-structure": [
+    297,
+    267,
+    366,
+    508
+   ],
+   "17-3-interval-trees": [
+    300,
+    270,
+    369,
+    511
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "18": {
+   "": [
+    393,
+    374,
+    509,
+    519
+   ],
+   "18-1-definition-of-b-trees": [
+    393,
+    374,
+    509,
+    523
+   ],
+   "18-2-basic-operations-on-b-trees": [
+    396,
+    377,
+    512,
+    526
+   ],
+   "18-3-deleting-a-key-from-a-b-tree": [
+    404,
+    384,
+    520,
+    535
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "19": {
+   "": [
+    449,
+    423,
+    582,
+    542
+   ],
+   "19-1-disjoint-set-operations": [
+    449,
+    423,
+    582,
+    542
+   ],
+   "19-2-linked-list-representation-of-disjoint-sets": [
+    452,
+    425,
+    585,
+    545
+   ],
+   "19-3-disjoint-set-forests": [
+    455,
+    429,
+    589,
+    549
+   ],
+   "19-4-analysis-of-union-by-rank-with-path-compression": [
+    459,
+    432,
+    594,
+    553
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "20": {
+   "": [
+    474,
+    445,
+    610,
+    571
+   ],
+   "20-1-representations-of-graphs": [
+    474,
+    445,
+    610,
+    571
+   ],
+   "20-2-breadth-first-search": [
+    478,
+    449,
+    615,
+    576
+   ],
+   "20-3-depth-first-search": [
+    486,
+    457,
+    624,
+    585
+   ],
+   "20-4-topological-sort": [
+    494,
+    465,
+    633,
+    595
+   ],
+   "20-5-strongly-connected-components": [
+    497,
+    468,
+    636,
+    598
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "21": {
+   "": [
+    508,
+    477,
+    646,
+    607
+   ],
+   "21-1-growing-a-minimum-spanning-tree": [
+    508,
+    477,
+    646,
+    608
+   ],
+   "21-2-the-algorithms-of-kruskal-and-prim": [
+    513,
+    482,
+    652,
+    613
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "22": {
+   "": [
+    541,
+    497,
+    672,
+    626
+   ],
+   "22-1-the-bellman-ford-algorithm": [
+    541,
+    497,
+    672,
+    634
+   ],
+   "22-2-single-source-shortest-paths-in-directed-acyclic-graphs": [
+    545,
+    501,
+    676,
+    638
+   ],
+   "22-3-dijkstra-s-algorithm": [
+    536,
+    504,
+    679,
+    642
+   ],
+   "22-4-difference-constraints-and-shortest-paths": [
+    548,
+    509,
+    685,
+    648
+   ],
+   "22-5-proofs-of-shortest-paths-properties": [
+    527,
+    516,
+    692,
+    655
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "23": {
+   "": [
+    561,
+    529,
+    707,
+    668
+   ],
+   "23-1-shortest-paths-and-matrix-multiplication": [
+    561,
+    529,
+    707,
+    670
+   ],
+   "23-2-the-floyd-warshall-algorithm": [
+    567,
+    535,
+    714,
+    677
+   ],
+   "23-3-johnson-s-algorithm-for-sparse-graphs": [
+    574,
+    541,
+    721,
+    684
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "24": {
+   "": [
+    589,
+    548,
+    730,
+    692
+   ],
+   "24-1-flow-networks": [
+    589,
+    548,
+    730,
+    693
+   ],
+   "24-2-the-ford-fulkerson-method": [
+    596,
+    554,
+    735,
+    698
+   ],
+   "24-3-maximum-bipartite-matching": [
+    609,
+    566,
+    753,
+    715
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "25": {
+   "": [
+    609,
+    566,
+    753,
+    726
+   ],
+   "25-1-maximum-bipartite-matching-revisited": [
+    609,
+    566,
+    753,
+    727
+   ],
+   "25-2-the-stable-marriage-problem": [
+    null,
+    null,
+    null,
+    738
+   ],
+   "25-3-the-hungarian-algorithm-for-the-assignment-problem": [
+    null,
+    null,
+    null,
+    745
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "26": {
+   "": [
+    null,
+    null,
+    795,
+    770
+   ],
+   "26-1-the-basics-of-fork-join-parallelism": [
+    null,
+    null,
+    795,
+    772
+   ],
+   "26-2-parallel-matrix-multiplication": [
+    null,
+    null,
+    813,
+    792
+   ],
+   "26-3-parallel-merge-sort": [
+    null,
+    null,
+    818,
+    797
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "27": {
+   "": [
+    null,
+    null,
+    null,
+    813
+   ],
+   "27-1-waiting-for-an-elevator": [
+    null,
+    null,
+    null,
+    814
+   ],
+   "27-2-maintaining-a-search-list": [
+    null,
+    null,
+    null,
+    817
+   ],
+   "27-3-online-caching": [
+    null,
+    null,
+    null,
+    824
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "28": {
+   "": [
+    758,
+    648,
+    834,
+    841
+   ],
+   "28-1-solving-systems-of-linear-equations": [
+    758,
+    648,
+    834,
+    841
+   ],
+   "28-2-inverting-matrices": [
+    771,
+    660,
+    848,
+    855
+   ],
+   "28-3-symmetric-positive-definite-matrices-and-least-squares-approximation": [
+    775,
+    664,
+    853,
+    860
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "29": {
+   "": [
+    null,
+    679,
+    871,
+    872
+   ],
+   "29-1-linear-programming-formulations-and-algorithms": [
+    null,
+    679,
+    871,
+    875
+   ],
+   "29-2-formulating-problems-as-linear-programs": [
+    null,
+    687,
+    880,
+    882
+   ],
+   "29-3-duality": [
+    null,
+    705,
+    900,
+    888
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "30": {
+   "": [
+    787,
+    722,
+    921,
+    899
+   ],
+   "30-1-representing-polynomials": [
+    787,
+    722,
+    921,
+    901
+   ],
+   "30-2-the-dft-and-fft": [
+    792,
+    724,
+    927,
+    907
+   ],
+   "30-3-fft-circuits": [
+    800,
+    728,
+    936,
+    916
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "31": {
+   "": [
+    811,
+    737,
+    948,
+    925
+   ],
+   "31-1-elementary-number-theoretic-notions": [
+    811,
+    737,
+    948,
+    926
+   ],
+   "31-2-greatest-common-divisor": [
+    817,
+    744,
+    954,
+    933
+   ],
+   "31-3-modular-arithmetic": [
+    823,
+    750,
+    960,
+    938
+   ],
+   "31-4-solving-modular-linear-equations": [
+    829,
+    756,
+    967,
+    946
+   ],
+   "31-5-the-chinese-remainder-theorem": [
+    832,
+    760,
+    971,
+    950
+   ],
+   "31-6-powers-of-an-element": [
+    836,
+    764,
+    975,
+    954
+   ],
+   "31-7-the-rsa-public-key-cryptosystem": [
+    840,
+    769,
+    979,
+    958
+   ],
+   "31-8-primality-testing": [
+    846,
+    774,
+    986,
+    964
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "32": {
+   "": [
+    864,
+    792,
+    1009,
+    979
+   ],
+   "32-1-the-naive-string-matching-algorithm": [
+    864,
+    792,
+    1009,
+    982
+   ],
+   "32-2-the-rabin-karp-algorithm": [
+    866,
+    794,
+    1011,
+    984
+   ],
+   "32-3-string-matching-with-finite-automata": [
+    871,
+    799,
+    1016,
+    989
+   ],
+   "32-4-the-knuth-morris-pratt-algorithm": [
+    878,
+    805,
+    1023,
+    997
+   ],
+   "32-5-suffix-arrays": [
+    null,
+    null,
+    null,
+    1007
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "33": {
+   "": [
+    null,
+    null,
+    null,
+    1025
+   ],
+   "33-1-clustering": [
+    null,
+    null,
+    null,
+    1027
+   ],
+   "33-2-multiplicative-weights-algorithms": [
+    null,
+    null,
+    null,
+    1037
+   ],
+   "33-3-gradient-descent": [
+    null,
+    null,
+    null,
+    1044
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "34": {
+   "": [
+    926,
+    845,
+    1074,
+    1064
+   ],
+   "34-1-polynomial-time": [
+    926,
+    845,
+    1074,
+    1070
+   ],
+   "34-2-polynomial-time-verification": [
+    933,
+    851,
+    1082,
+    1078
+   ],
+   "34-3-np-completeness-and-reducibility": [
+    938,
+    856,
+    1088,
+    1083
+   ],
+   "34-4-np-completeness-proofs": [
+    948,
+    866,
+    1099,
+    1094
+   ],
+   "34-5-np-complete-problems": [
+    955,
+    874,
+    1107,
+    1102
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "35": {
+   "": [
+    975,
+    892,
+    1129,
+    1126
+   ],
+   "35-1-the-vertex-cover-problem": [
+    975,
+    892,
+    1129,
+    1128
+   ],
+   "35-2-the-traveling-salesperson-problem": [
+    978,
+    895,
+    1132,
+    1131
+   ],
+   "35-3-the-set-covering-problem": [
+    983,
+    900,
+    1138,
+    1137
+   ],
+   "35-4-randomization-and-linear-programming": [
+    null,
+    905,
+    1144,
+    1141
+   ],
+   "35-5-the-subset-sum-problem": [
+    987,
+    910,
+    1149,
+    1146
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "appendix": {
+   "": [
+    54,
+    920,
+    1166,
+    1162
+   ],
+   "a-summations": [
+    54,
+    920,
+    1166,
+    1162
+   ],
+   "b-sets-etc": [
+    88,
+    931,
+    1179,
+    1175
+   ],
+   "c-counting-and-probability": [
+    110,
+    952,
+    1204,
+    1200
+   ],
+   "d-matrices": [
+    739,
+    632,
+    1238,
+    1236
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "b01": {
+   "": [
+    410,
+    390,
+    528,
+    null
+   ],
+   "binomial-heaps": [
+    410,
+    390,
+    null,
+    null
+   ],
+   "fibonacci-heaps": [
+    430,
+    406,
+    528,
+    null
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "b02": {
+   "": [
+    null,
+    null,
+    553,
+    null
+   ],
+   "the-idea": [
+    null,
+    null,
+    553,
+    null
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "b03": {
+   "": [
+    896,
+    814,
+    1036,
+    null
+   ],
+   "line-segment-properties": [
+    896,
+    814,
+    1036,
+    null
+   ],
+   "determining-whether-any-pair-of-segments-intersects": [
+    901,
+    820,
+    1042,
+    null
+   ],
+   "finding-the-convex-hull": [
+    907,
+    826,
+    1050,
+    null
+   ],
+   "finding-the-closest-pair-of-points": [
+    917,
+    834,
+    1060,
+    null
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "b04": {
+   "": [
+    643,
+    601,
+    null,
+    null
+   ],
+   "comparison-networks-and-the-zero-one-principle": [
+    643,
+    601,
+    null,
+    null
+   ],
+   "combinational-circuits-and-adders": [
+    664,
+    null,
+    null,
+    null
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "b05": {
+   "": [
+    701,
+    null,
+    null,
+    null
+   ],
+   "pointer-jumping-and-list-ranking": [
+    701,
+    null,
+    null,
+    null
+   ],
+   "parallel-prefix": [
+    723,
+    null,
+    null,
+    null
+   ],
+   "exam-practice-and-answers": [
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ }
+}

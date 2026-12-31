@@ -1,0 +1,248 @@
+[
+  {
+    "id": "01",
+    "title": "1. The Role of Algorithms in Computing",
+    "path": "chapters/01.md",
+    "group": "Core"
+  },
+  {
+    "id": "02",
+    "title": "2. Getting Started",
+    "path": "chapters/02.md",
+    "group": "Core"
+  },
+  {
+    "id": "03",
+    "title": "3. Characterizing Running Times",
+    "path": "chapters/03.md",
+    "group": "Core"
+  },
+  {
+    "id": "04",
+    "title": "4. Divide-and-Conquer",
+    "path": "chapters/04.md",
+    "group": "Core"
+  },
+  {
+    "id": "05",
+    "title": "5. Probabilistic Analysis and Randomized Algorithms",
+    "path": "chapters/05.md",
+    "group": "Core"
+  },
+  {
+    "id": "06",
+    "title": "6. Heapsort",
+    "path": "chapters/06.md",
+    "group": "Core"
+  },
+  {
+    "id": "07",
+    "title": "7. Quicksort",
+    "path": "chapters/07.md",
+    "group": "Core"
+  },
+  {
+    "id": "08",
+    "title": "8. Sorting in Linear Time",
+    "path": "chapters/08.md",
+    "group": "Core"
+  },
+  {
+    "id": "09",
+    "title": "9. Medians and Order Statistics",
+    "path": "chapters/09.md",
+    "group": "Core"
+  },
+  {
+    "id": "10",
+    "title": "10. Elementary Data Structures",
+    "path": "chapters/10.md",
+    "group": "Core"
+  },
+  {
+    "id": "11",
+    "title": "11. Hash Tables",
+    "path": "chapters/11.md",
+    "group": "Core"
+  },
+  {
+    "id": "12",
+    "title": "12. Binary Search Trees",
+    "path": "chapters/12.md",
+    "group": "Core"
+  },
+  {
+    "id": "13",
+    "title": "13. Red-Black Trees",
+    "path": "chapters/13.md",
+    "group": "Core"
+  },
+  {
+    "id": "14",
+    "title": "14. Dynamic Programming",
+    "path": "chapters/14.md",
+    "group": "Core"
+  },
+  {
+    "id": "15",
+    "title": "15. Greedy Algorithms",
+    "path": "chapters/15.md",
+    "group": "Core"
+  },
+  {
+    "id": "16",
+    "title": "16. Amortized Analysis",
+    "path": "chapters/16.md",
+    "group": "Core"
+  },
+  {
+    "id": "17",
+    "title": "17. Augmenting Data Structures",
+    "path": "chapters/17.md",
+    "group": "Core"
+  },
+  {
+    "id": "18",
+    "title": "18. B-Trees",
+    "path": "chapters/18.md",
+    "group": "Core"
+  },
+  {
+    "id": "19",
+    "title": "19. Data Structures for Disjoint Sets",
+    "path": "chapters/19.md",
+    "group": "Core"
+  },
+  {
+    "id": "20",
+    "title": "20. Elementary Graph Algorithms",
+    "path": "chapters/20.md",
+    "group": "Core"
+  },
+  {
+    "id": "21",
+    "title": "21. Minimum Spanning Trees",
+    "path": "chapters/21.md",
+    "group": "Core"
+  },
+  {
+    "id": "22",
+    "title": "22. Single-Source Shortest Paths",
+    "path": "chapters/22.md",
+    "group": "Core"
+  },
+  {
+    "id": "23",
+    "title": "23. All-Pairs Shortest Paths",
+    "path": "chapters/23.md",
+    "group": "Core"
+  },
+  {
+    "id": "24",
+    "title": "24. Maximum Flow",
+    "path": "chapters/24.md",
+    "group": "Core"
+  },
+  {
+    "id": "25",
+    "title": "25. Matchings in Bipartite Graphs",
+    "path": "chapters/25.md",
+    "group": "Core"
+  },
+  {
+    "id": "26",
+    "title": "26. Parallel Algorithms",
+    "path": "chapters/26.md",
+    "group": "Core"
+  },
+  {
+    "id": "27",
+    "title": "27. Online Algorithms",
+    "path": "chapters/27.md",
+    "group": "Core"
+  },
+  {
+    "id": "28",
+    "title": "28. Matrix Operations",
+    "path": "chapters/28.md",
+    "group": "Core"
+  },
+  {
+    "id": "29",
+    "title": "29. Linear Programming",
+    "path": "chapters/29.md",
+    "group": "Core"
+  },
+  {
+    "id": "30",
+    "title": "30. Polynomials and the FFT",
+    "path": "chapters/30.md",
+    "group": "Core"
+  },
+  {
+    "id": "31",
+    "title": "31. Number-Theoretic Algorithms",
+    "path": "chapters/31.md",
+    "group": "Core"
+  },
+  {
+    "id": "32",
+    "title": "32. String Matching",
+    "path": "chapters/32.md",
+    "group": "Core"
+  },
+  {
+    "id": "33",
+    "title": "33. Machine-Learning Algorithms",
+    "path": "chapters/33.md",
+    "group": "Core"
+  },
+  {
+    "id": "34",
+    "title": "34. NP-Completeness",
+    "path": "chapters/34.md",
+    "group": "Core"
+  },
+  {
+    "id": "35",
+    "title": "35. Approximation Algorithms",
+    "path": "chapters/35.md",
+    "group": "Core"
+  },
+  {
+    "id": "appendix",
+    "title": "Appendix: Mathematical Background",
+    "path": "chapters/appendix.md",
+    "group": "Appendix"
+  },
+  {
+    "id": "b01",
+    "title": "B1. Fibonacci and Binomial Heaps",
+    "path": "chapters/b01.md",
+    "group": "Earlier editions"
+  },
+  {
+    "id": "b02",
+    "title": "B2. van Emde Boas Trees",
+    "path": "chapters/b02.md",
+    "group": "Earlier editions"
+  },
+  {
+    "id": "b03",
+    "title": "B3. Computational Geometry",
+    "path": "chapters/b03.md",
+    "group": "Earlier editions"
+  },
+  {
+    "id": "b04",
+    "title": "B4. Sorting Networks and Arithmetic Circuits",
+    "path": "chapters/b04.md",
+    "group": "Earlier editions"
+  },
+  {
+    "id": "b05",
+    "title": "B5. PRAM Algorithms",
+    "path": "chapters/b05.md",
+    "group": "Earlier editions"
+  }
+]

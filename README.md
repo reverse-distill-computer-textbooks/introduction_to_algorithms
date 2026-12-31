@@ -10,6 +10,17 @@ python3 python/algorithms/sorting/heapsort.py                      # run one Pyt
 python3 -m http.server 8000     # then open http://localhost:8000/
 ```
 
+## Chapter study notes
+
+**[`notes.html`](notes.html)** reads the chapter notes in `chapters/`: 35 chapters in 4th-edition order, a maths appendix, and five chapters for material only the older editions have. They explain why and when each idea is used, with runnable Python examples, experiments to try with an AI and practice questions; full Rust and Python implementations stay in the explorer.
+
+```bash
+uv run --no-project python tests/check_examples.py   # run every Python example in the notes
+uv run scripts/build_textbook_map.py                 # rebuild data/textbooks.json
+```
+
+If you own the book, put your copies in an ignored `textbooks/` folder (file names are listed in `scripts/build_textbook_map.py`) and serve the repository over HTTP; **Show original** then opens the matching page beside the notes. No textbook file or text is part of this repository.
+
 ## Layout
 
 | Path | Contents |
